@@ -24,3 +24,7 @@ Welcome to the aipromise wiki!
 用户匹配：推荐匹配度高的对象
 功能：陌生推荐，预测契合度，关系修复
 
+设计完整价值：v=n*p
+标的发布pro：本人的一个pro“real right or work results”，时间属性，地点属性，赎回设定“pri”，
+本人属性pro：自然属性（可用），知识属性（可证），社会属性（可控），私产使用权（房产地产车辆设备）
+p=pri，p=pro
